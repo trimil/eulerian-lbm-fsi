@@ -1,0 +1,23 @@
+# build
+*.o
+/lbm
+/lbm_*
+
+# simulation outputs
+/results/
+*.log
+*.vti
+*.pvd
+*.npy
+
+# python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# editors / OS
+.vscode/
+.idea/
+.DS_Store
+._*
+*~

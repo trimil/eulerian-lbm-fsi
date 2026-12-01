@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Eulerian LBM-FSI: a monolithic, fully Eulerian lattice Boltzmann solver for fluid-structure interaction"
+type: software
+authors:
+  - family-names: Millet
+    given-names: Tristan
+    affiliation: "LaSIE, UMR CNRS 7356, La Rochelle Université"
+license: MIT
+repository-code: "https://github.com/trimil/eulerian-lbm-fsi"
+keywords:
+  - lattice Boltzmann
+  - fluid-structure interaction
+  - fully Eulerian
+  - MTHINC
+  - hyperelasticity
+  - large density ratio
